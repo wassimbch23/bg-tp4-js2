@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <title>Manipulation du DOM</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <table border="1" id="table_container">
+            <tr>
+                <th class="col_number">N</th>
+                <th class="col_text">Nom</th>
+                <th class="col_text">Prenom</th>
+                <th class="col_number">Points</th>
+                <th class="col_checkbox">Select</th>
+            </tr>
+            <tr>
+                <td class="col_number">1</td>
+                <td class="col_text">Nom1</td>
+                <td class="col_text">Prenom1</td>
+                <td class="col_number">5</td>
+                <td class="col_checkbox"><input type="checkbox"/></td>
+            </tr>
+            <tr>
+                <td class="col_number">2</td>
+                <td class="col_text">Nom2</td>
+                <td class="col_text">Prenom2</td>
+                <td class="col_number">5</td>
+                <td class="col_checkbox"><input type="checkbox"/></td>
+            </tr>
+            <tr>
+                <td class="col_number">3</td>
+                <td class="col_text">Nom3</td>
+                <td class="col_text">Prenom3</td>
+                <td class="col_number">5</td>
+                <td class="col_checkbox"><input type="checkbox"/></td>
+            </tr>
+        </table>
+        <div id="buttons">
+            <button onclick="doInsertRowTable('99','nom','prenom',10)">Ajouter</button>   
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>

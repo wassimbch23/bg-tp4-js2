@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <title>Manipulation du DOM</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <table border="1" id="table_container">
+            <tr>
+                <th class="col_number">N</th>
+                <th class="col_text">Nom</th>
+                <th class="col_text">Prenome</th>
+                <th class="col_number">Points</th>
+                <th class="col_checkbox">Select</th>
+            </tr>
+        </table>
+        <div id="buttons">
+            <button onclick="doInsertRowTable('99','nom','prenom',10)">Ajouter</button>
+            <button onclick="ConsoleTableau()">Console Tableau</button>
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+</html>
